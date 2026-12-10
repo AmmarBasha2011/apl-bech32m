@@ -3,7 +3,7 @@
  "package": "bech32m",
  "version": "1.0.0",
  "title": "مكتبة bech32m للغة APL",
- "description": "مكتبة bech32m للغة APL. كلمات عربية للغة APL تلف حزمة bech32m.",
+ "description": "ترميز Bech32m وفكّه بأسماء عربية: إنشاء المجموع الاختباري وفك الترميز.",
  "entry": "bech32m_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
